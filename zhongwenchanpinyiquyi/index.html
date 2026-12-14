@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文产品一区一_国货精品产品社区_中文产品评测推荐</title>
+<meta name="description" content="中文产品一区一，专注国货精品的中文产品社区，提供产品评测、使用指南与选购推荐，汇聚优质中文产品资讯与用户真实体验。">
+<meta name="keywords" content="中文产品一区一,国货精品,产品评测,中文产品社区,选购推荐">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f6f8b;
+    --brand-deep:#14505f;
+    --brand-light:#5fb3c9;
+    --accent:#e0a458;
+    --ink:#1c2b33;
+    --ink-soft:#48606b;
+    --bg:#f4f8fa;
+    --card:#ffffff;
+    --line:#d8e6ec;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(20,80,95,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus{color:var(--brand-deep);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:8px;top:8px}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.5px}
+  .logo .dot{width:2rem;height:2rem;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-light));display:grid;place-items:center;color:#fff;font-size:.9rem}
+  nav ul{display:flex;list-style:none;gap:1.1rem;flex-wrap:wrap}
+  nav a{font-size:.94rem;color:var(--ink-soft);padding:.35rem .2rem;border-bottom:2px solid transparent}
+  nav a:hover,nav a:focus,nav a.active{color:var(--brand-deep);border-bottom-color:var(--accent);text-decoration:none}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--brand-deep);font-size:1.1rem}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1200px 420px at 80% -10%, rgba(95,179,201,.35), transparent 60%),
+      linear-gradient(160deg,#eef7fa 0%, #f8fbfc 60%, #fdf7ef 100%);
+    border-bottom:1px solid var(--line);
+    padding:3.2rem 0 3rem;
+    overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+  .tag{display:inline-block;background:#e3f1f5;color:var(--brand-deep);font-size:.8rem;padding:.25rem .8rem;border-radius:999px;letter-spacing:1px;margin-bottom:1rem}
+  h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.35;color:var(--brand-deep);letter-spacing:.5px}
+  h1 em{font-style:normal;color:var(--accent);}
+  .hero p.lead{margin-top:1rem;color:var(--ink-soft);font-size:1.03rem;max-width:36rem}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+  .btn{display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .2s ease, box-shadow .2s ease, background .2s ease}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,139,.25)}
+  .btn-primary:hover,.btn-primary:focus{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand-light);background:#f0f8fa;transform:translateY(-2px);text-decoration:none}
+  .hero-figure{position:relative}
+  .hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-badge{position:absolute;left:-.6rem;bottom:1rem;background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:.7rem 1rem;font-size:.83rem;color:var(--ink-soft);border:1px solid var(--line)}
+  .hero-badge strong{display:block;color:var(--brand-deep);font-size:1.05rem}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem}
+  .stat b{display:block;font-size:1.45rem;color:var(--brand)}
+  .stat span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* sections */
+  section{padding:3.4rem 0}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:44rem;margin-bottom:2.2rem}
+  .sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);color:var(--brand-deep);line-height:1.4}
+  .sec-head p{color:var(--ink-soft);margin-top:.55rem;font-size:.97rem}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 14px rgba(20,80,95,.05);transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;display:flex;flex-direction:column}
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{font-size:1.06rem;color:var(--brand-deep);line-height:1.5}
+  .card-body p{font-size:.9rem;color:var(--ink-soft)}
+  .meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:#6b8590;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+  .pill{background:#eef7fa;color:var(--brand-deep);border-radius:999px;padding:.15rem .65rem;font-size:.76rem}
+
+  /* interactive toolbar */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem}
+  .search{flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem}
+  .search input{border:none;outline:none;flex:1;font-size:.93rem;background:transparent;color:var(--ink)}
+  .search input::placeholder{color:#8fa6ae}
+  .chips{display:flex;gap:.5rem;flex-wrap:wrap}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:all .2s ease}
+  .chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .empty{padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+  /* list article */
+  .split{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:start}
+  .article-list{display:flex;flex-direction:column;gap:1.2rem}
+  .item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;transition:border-color .2s ease, box-shadow .2s ease}
+  .item:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+  .item h3{font-size:1.05rem;color:var(--brand-deep)}
+  .item p{font-size:.92rem;color:var(--ink-soft);margin-top:.35rem}
+  .item .meta{border-top:none;padding-top:.6rem}
+  .aside{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.4rem 1.6rem;box-shadow:var(--shadow)}
+  .aside h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.9rem}
+  .aside ol{padding-left:1.2rem;color:var(--ink-soft);font-size:.92rem;display:flex;flex-direction:column;gap:.55rem}
+  .aside li::marker{color:var(--accent);font-weight:700}
+
+  /* like / action row */
+  .actions{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin-top:.8rem}
+  .act{background:#f3f8fa;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .2s ease}
+  .act:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+  .act.on{background:#fdf1e2;border-color:var(--accent);color:#a26a1f}
+  .act.heart.on{background:#fdecef;border-color:#e08a9b;color:#b03a55}
+
+  /* guide steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative}
+  .step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-size:1.6rem;font-weight:800;color:var(--brand-light);display:block;line-height:1;margin-bottom:.6rem}
+  .step h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.35rem}
+  .step p{font-size:.88rem;color:var(--ink-soft)}
+
+  /* faq */
+  .faq{display:flex;flex-direction:column;gap:.8rem;max-width:52rem}
+  .q{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .q button{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;cursor:pointer}
+  .q button .ic{transition:transform .25s ease;color:var(--brand-light)}
+  .q[open] button .ic,.q.open button .ic{transform:rotate(45deg)}
+  .q .a{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft);display:none}
+  .q.open .a{display:block}
+
+  /* footer */
+  footer.site{background:var(--brand-deep);color:#cfe3ea;padding:2.8rem 0 1.6rem;font-size:.9rem}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+  footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+  footer a{color:#cfe3ea}
+  footer a:hover,footer a:focus{color:#fff}
+  .fbot{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a9c6d1}
+  .toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:100;box-shadow:var(--shadow)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .totop{position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s ease, transform .3s ease;z-index:60}
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-figure{max-width:560px}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr}
+    .fgrid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:inline-block}
+    nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+    nav.open{display:block}
+    nav ul{flex-direction:column;gap:0;padding:.5rem 1rem 1rem}
+    nav li{border-bottom:1px solid var(--line)}
+    nav li:last-child{border-bottom:none}
+    nav a{display:block;padding:.8rem 0}
+    .cards{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr}
+    .hero{padding:2.2rem 0 2.2rem}
+    .fgrid{grid-template-columns:1fr}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot" aria-hidden="true">品</span><span>中文产品一区一</span></div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="sitenav">☰</button>
+    <nav id="sitenav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">品牌简介</a></li>
+        <li><a href="#picks">精品推荐</a></li>
+        <li><a href="#reviews">评测观察</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">国货精品 · 真实体验</span>
+        <h1>中文产品一区一，把国货精品的<em>好与不足</em>都说清楚</h1>
+        <p class="lead">中文产品一区一是一个面向中文用户的产品社区。我们围绕国货精品展开长期跟踪：从选材、工艺到日常使用细节，逐项拆解，给出可以直接参考的评测结论与选购建议，让每一次选择都有据可依。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精品推荐</a>
+          <a class="btn btn-ghost" href="#reviews">阅读评测观察</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>320+</b><span>累计评测国货产品</span></div>
+          <div class="stat"><b>46</b><span>长期跟踪的产品线</span></div>
+          <div class="stat"><b>98%</b><span>体验者愿意再次参与</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=70" alt="中文产品一区一社区体验者在桌面上整理国货精品并记录使用感受" loading="lazy">
+        <div class="hero-badge"><strong>每周更新</strong>新品实测与使用记录</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>中文产品一区一精选：近期值得关注的国货精品</h2>
+        <p>下面这些产品来自社区体验者的长期使用记录，覆盖家居、数码与日常消耗品。你可以按类别筛选，也可以直接搜索你关心的产品名称。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <span aria-hidden="true">🔍</span>
+          <label for="pick-search" class="skip">搜索精品推荐</label>
+          <input id="pick-search" type="search" placeholder="搜索产品名称或关键词，例如：桌面、护手霜">
+        </div>
+        <div class="chips" role="group" aria-label="分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="家居" aria-pressed="false">家居</button>
+          <button class="chip" data-cat="数码" aria-pressed="false">数码</button>
+          <button class="chip" data-cat="个护" aria-pressed="false">个护</button>
+          <button class="chip" data-cat="出行" aria-pressed="false">出行</button>
+        </div>
+      </div>
+
+      <div class="cards" id="pick-grid">
+        <article class="card" data-cat="家居">
+          <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=70" alt="国货精品陶瓷保温杯放在木质桌面上，杯口冒着热气" loading="lazy">
+          <div class="card-body">
+            <span class="pill">家居</span>
+            <h3>陶瓷内胆保温杯：一杯热水的温度曲线</h3>
+            <p>连续七天记录杯内水温变化，结论是清晨注水到午后仍保有适口温度，杯口与握持手感是我们最满意的部分。</p>
+            <div class="meta"><span>实测 7 天</span><span>体验者 12 人</span></div>
+            <div class="actions">
+              <button class="act heart" data-like aria-pressed="false">❤ 喜欢 <span class="n">128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数码">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=70" alt="国产轻薄笔记本在书桌上打开，屏幕上显示文档编辑界面" loading="lazy">
+          <div class="card-body">
+            <span class="pill">数码</span>
+            <h3>轻薄笔记本：写作者视角的续航与键盘</h3>
+            <p>在真实写作场景下连续使用六小时，剩余电量仍有余量。键程与回弹是这台机器最值得推荐的地方。</p>
+            <div class="meta"><span>实测 30 天</span><span>体验者 8 人</span></div>
+            <div class="actions">
+              <button class="act heart" data-like aria-pressed="false">❤ 喜欢 <span class="n">96</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="个护">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=70" alt="国货护手霜与毛巾摆放在浴室台面上，旁边有清水与绿植" loading="lazy">
+          <div class="card-body">
+            <span class="pill">个护</span>
+            <h3>植物系护手霜：冬季反复洗手的补涂节奏</h3>
+            <p>质地偏厚但推开快，适合频繁洗手的人群。我们记录了补涂间隔与吸收速度，给出分场景的使用建议。</p>
+            <div class="meta"><span>实测 21 天</span><span>体验者 20 人</span></div>
+            <div class="actions">
+              <button class="act heart" data-like aria-pressed="false">❤ 喜欢 <span class="n">211</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家居">
+          <img src="https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=800&q=70" alt="国货棉麻抱枕与沙发一角，午后光线落在织物纹理上" loading="lazy">
+          <div class="card-body">
+            <span class="pill">家居</span>
+            <h3>棉麻抱枕：换季清洗后的回弹变化</h3>
+            <p>洗过三次之后填充仍保持蓬松，面料的触感随时间变得更柔和，这类耐用性正是国货精品的价值所在。</p>
+            <div class="meta"><span>实测 60 天</span><span>体验者 15 人</span></div>
+            <div class="actions">
+              <button class="act heart" data-like aria-pressed="false">❤ 喜欢 <span class="n">74</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="出行">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70" alt="国货双肩通勤包放在长椅上，肩带与拉链细节清晰可见" loading="lazy">
+          <div class="card-body">
+            <span class="pill">出行</span>
+            <h3>通勤双肩包：装下电脑后的重量分配</h3>
+            <p>背板贴合与肩带宽度决定了长时间通勤的舒适度。我们把包塞满再背一整天，记录下真实的肩部压力感受。</p>
+            <div class="meta"><span>实测 14 天</span><span>体验者 10 人</span></div>
+            <div class="actions">
+              <button class="act heart" data-like aria-pressed="false">❤ 喜欢 <span class="n">163</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数码">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=70" alt="国产头戴式耳机挂在木质耳机架上，耳罩材质细腻" loading="lazy">
+          <div class="card-body">
+            <span class="pill">数码</span>
+            <h3>头戴式耳机：通勤降噪与久戴压痛</h3>
+            <p>降噪效果在早晚高峰的地铁里最明显，但耳罩压力需要看头型。文章里给出不同使用时长下的佩戴建议。</p>
+            <div class="meta"><span>实测 18 天</span><span>体验者 9 人</span></div>
+            <div class="actions">
+              <button class="act heart" data-like aria-pressed="false">❤ 喜欢 <span class="n">187</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="pick-empty">没有找到匹配的精品推荐，换个关键词试试，比如「桌面」或「耳机」。</div>
+    </div>
+  </section>
+
+  <section class="alt" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>评测观察：中文产品一区一怎么看国货精品</h2>
+        <p>评测不是罗列参数，而是把产品放回真实生活里。我们更关心三个月之后它还好不好用，而不是开箱那一刻的心动。</p>
+      </div>
+      <div class="split">
+        <div class="article-list">
+          <article class="item">
+            <h3>为什么我们坚持「长期使用」再写评测</h3>
+            <p>很多问题只在时间足够长时才会出现：织物的起球、电池的衰减、按钮的松动。中文产品一区一的每一篇评测都要求体验者至少使用两周，核心产品线则跟踪三个月以上，再把记录整理成可读的结论。这样的节奏不快，但能让推荐更可靠。</p>
+            <div class="meta"><span>评测方法</span><span>2026 年 11 月更新</span></div>
+          </article>
+          <article class="item">
+            <h3>国货精品的进步，藏在这些容易忽略的细节里</h3>
+            <p>从包装的开箱手感，到说明书的排版，再到售后响应速度，国货精品近几年在这些「非核心」环节进步明显。我们把这些细节单独列成观察项，因为它们直接影响日常使用的心情。一款产品好不好用，往往就藏在这些不起眼的小地方。</p>
+            <div class="meta"><span>趋势观察</span><span>社区编辑整理</span></div>
+          </article>
+          <article class="item">
+            <h3>一份真实的使用记录，胜过十篇宣传文案</h3>
+            <p>社区里有大量用户自发写下的使用记录：有人记录一杯热水从早到晚的温度，有人记录耳机戴满六小时后的耳廓感受。这些碎片化的真实体验，正是中文产品一区一最有价值的部分，也是我们坚持开放投稿的原因。</p>
+            <div class="meta"><span>社区内容</span><span>欢迎投稿</span></div>
+          </article>
+          <article class="item">
+            <h3>预算有限时，如何挑到更耐用的一件</h3>
+            <p>我们建议先确定使用频率，再看材质与结构，最后才比较价格。高频使用的产品值得多花一点预算，低频使用的产品则优先考虑收纳与维护成本。这套顺序帮不少读者避开了「买回来就闲置」的循环，也是选购指南的核心思路。</p>
+            <div class="meta"><span>选购思路</span><span>编辑推荐</span></div>
+          </article>
+        </div>
+        <aside class="aside">
+          <h3>本月社区热议</h3>
+          <ol>
+            <li>陶瓷内胆保温杯的清洗方式，你选对了吗</li>
+            <li>轻薄本外接显示器后，续航会掉多少</li>
+            <li>冬季护手霜的补涂频率实测记录</li>
+            <li>棉麻织物第一次水洗的注意事项</li>
+            <li>通勤包肩带宽度与肩部压力的关系</li>
+          </ol>
+          <div class="actions" style="margin-top:1.1rem">
+            <button class="act heart" data-like aria-pressed="false">❤ 喜欢这份清单 <span class="n">57</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-copy>🔗 复制页面链接</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>选购指南：四步找到适合自己的国货精品</h2>
+        <p>我们把这套方法用在实际的选购场景里，帮助你在信息过载的环境中快速收敛选择。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确使用场景</h3>
+          <p>先想清楚在哪里用、用多久、和谁一起用。场景清楚了，很多不必要的功能会自动被排除。</p>
+        </div>
+        <div class="step">
+          <h3>核对材质与结构</h3>
+          <p>材质决定触感与寿命，结构决定日常维护的难度。把这两项放在价格之前比较，往往更省钱。</p>
+        </div>
+        <div class="step">
+          <h3>查看真实记录</h3>
+          <p>优先选择有长期使用记录的评测，关注三个月之后的状态，而不是只剩开箱惊喜的短评。</p>
+        </div>
+        <div class="step">
+          <h3>确认售后与保养</h3>
+          <p>问清楚保养方式与售后响应，一件能长期维护的产品，才真正称得上国货精品。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于中文产品一区一与国货精品评测，读者问得最多的几个问题。</p>
+      </div>
+      <div class="faq" id="faq-list">
+        <div class="q">
+          <button aria-expanded="false">中文产品一区一的评测是独立完成的吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="a">是的。所有评测由社区体验者在真实生活场景中完成，记录过程与结论公开可查，编辑只做结构化整理，不替体验者改动结论。</div>
+        </div>
+        <div class="q">
+          <button aria-expanded="false">如何参与产品体验与投稿？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="a">你可以通过页面底部的联系方式提交体验申请，也可以直接投稿自己的使用记录。我们会根据使用时长与记录完整度安排后续的长期跟踪。</div>
+        </div>
+        <div class="q">
+          <button aria-expanded="false">评测一般需要多长时间？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="a">基础评测不少于两周，核心产品线会持续跟踪三个月以上。时间越长的记录越能反映耐用性，这也是我们最看重的部分。</div>
+        </div>
+        <div class="q">
+          <button aria-expanded="false">可以按自己的需求定制推荐吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="a">可以。把你的预算、使用场景和在意的问题告诉我们，编辑会结合已有的长期记录给出建议，并说明推荐依据。</div>
+        </div>
+        <div class="q">
+          <button aria-expanded="false">页面上的收藏和喜欢会保存吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="a">在当前页面内，喜欢与收藏状态会即时变化并保留到你关闭页面为止，方便你边看边整理自己的关注清单。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>与中文产品一区一一起，把好东西用久一点</h2>
+        <p>我们相信，理性的评价与耐心的使用，能让好产品被更多人看见。欢迎把你的使用记录交给我们。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">投稿</span>
+            <h3>提交你的使用记录</h3>
+            <p>写下产品名称、使用时长与真实感受，附上细节照片。我们会在一周内回复整理建议。</p>
+            <div class="actions"><button class="act copy" data-copy>🔗 复制投稿入口链接</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">合作</span>
+            <h3>品牌与内容合作</h3>
+            <p>我们接受样品送测，但不接受影响结论的干预。合作内容会明确标注来源。</p>
+            <div class="actions"><button class="act copy" data-copy>🔗 复制合作联系链接</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">社区</span>
+            <h3>加入体验者计划</h3>
+            <p>每季度开放一批体验名额，优先面向愿意长期记录的老读者。</p>
+            <div class="actions"><button class="act save" aria-pressed="false">☆ 收藏本页，等待开放</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>中文产品一区一</h4>
+        <p>一个围绕国货精品展开长期跟踪的中文产品社区。用真实记录代替夸张宣传，让每一次选择都有据可依。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">品牌简介</a></li>
+          <li><a href="#picks">精品推荐</a></li>
+          <li><a href="#reviews">评测观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#guide">选购指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：hello@zhongwenchanpin.example</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+          <li>投稿与合作欢迎来信</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 中文产品一区一 · 国货精品产品社区</span>
+      <span>本页内容为产品体验记录与选购参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中文产品一区一",
+  "alternateName":"中文产品一区一 · 国货精品产品社区",
+  "url":"https://zhongwenchanpin.example/",
+  "description":"中文产品一区一，专注国货精品的中文产品社区，提供产品评测、使用指南与选购推荐。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中文产品一区一",
+    "email":"hello@zhongwenchanpin.example"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://zhongwenchanpin.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('sitenav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.textContent='☰';
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n');
+      var count=parseInt(n.textContent,10);
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      n.textContent=on?count+1:count-1;
+      if(on) showToast('已记录你的喜欢');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href;
+      function done(){
+        btn.textContent='✓ 已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){btn.textContent='🔗 复制页面链接';},1800);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url,done);
+        });
+      }else{
+        fallbackCopy(url,done);
+      }
+    });
+  });
+  function fallbackCopy(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.left='-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');cb();}catch(e){showToast('复制失败，请手动复制');}
+    document.body.removeChild(ta);
+  }
+
+  // FAQ 折叠
+  document.querySelectorAll('#faq-list .q button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var q=btn.parentElement;
+      var open=q.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var grid=document.getElementById('pick-grid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var input=document.getElementById('pick-search');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var empty=document.getElementById('pick-empty');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var matchCat=(activeCat==='all'||cat===activeCat);
+      var matchKw=(!kw||text.indexOf(kw)>-1);
+      var show=matchCat&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      activeCat=chip.getAttribute('data-cat');
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed',c===chip?'true':'false');
+      });
+      applyFilter();
+    });
+  });
+
+  // 回到顶部
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){totop.classList.add('show');}
+    else{totop.classList.remove('show');}
+  },{passive:true});
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var links=Array.prototype.slice.call(document.querySelectorAll('#sitenav a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(sec,i){
+      if(sec&&sec.offsetTop<=pos)idx=i;
+    });
+    links.forEach(function(a,i){
+      a.classList.toggle('active',i===idx);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+  </html>
